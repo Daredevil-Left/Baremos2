@@ -39,33 +39,33 @@
         }
     </style>
 </head>
-<body class="bg-gray-100 dark:bg-gray-900 text-gray-800 dark:text-gray-200 min-h-screen p-4 sm:p-6 lg:p-8">
+<body class="bg-gray-900 text-gray-200 min-h-screen p-4 sm:p-6 lg:p-8">
     <div class="max-w-7xl mx-auto">
         <!-- Encabezado -->
         <header class="text-center mb-8">
-            <h1 class="text-3xl sm:text-4xl font-bold text-indigo-600 dark:text-indigo-400">Generador de Baremos</h1>
-            <p class="mt-2 text-lg text-gray-600 dark:text-gray-400">Crea tablas de interpretación para tus escalas Likert de forma rápida y sencilla.</p>
+            <h1 class="text-3xl sm:text-4xl font-bold text-cyan-400">Generador de Baremos</h1>
+            <p class="mt-2 text-lg text-gray-400">Crea tablas de interpretación para tus escalas Likert de forma rápida y sencilla.</p>
         </header>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <!-- Panel de Configuración -->
-            <div class="lg:col-span-1 bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg h-fit">
-                <h2 class="text-2xl font-semibold mb-6 border-b border-gray-200 dark:border-gray-700 pb-3">Configuración</h2>
-                
+            <div class="lg:col-span-1 bg-gray-800 p-6 rounded-2xl shadow-lg h-fit">
+                <h2 class="text-2xl font-semibold mb-6 border-b border-gray-700 pb-3">Configuración</h2>
+
                 <div class="space-y-5">
                     <div>
-                        <label for="variableName" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Nombre de la Variable/Dimensión</label>
-                        <input type="text" id="variableName" placeholder="Ej: Satisfacción Laboral" class="w-full bg-gray-50 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg p-2.5 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                        <label for="variableName" class="block text-sm font-medium text-gray-300 mb-1">Nombre de la Variable/Dimensión</label>
+                        <input type="text" id="variableName" placeholder="Ej: Satisfacción Laboral" class="w-full bg-gray-700 border border-gray-600 rounded-lg p-2.5 focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 outline-none transition">
                     </div>
 
                     <div>
-                        <label for="numItems" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Número de Ítems</label>
-                        <input type="number" id="numItems" value="10" min="1" class="w-full bg-gray-50 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg p-2.5 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                        <label for="numItems" class="block text-sm font-medium text-gray-300 mb-1">Número de Ítems</label>
+                        <input type="number" id="numItems" value="10" min="1" class="w-full bg-gray-700 border border-gray-600 rounded-lg p-2.5 focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 outline-none transition">
                     </div>
 
                     <div>
-                        <label for="likertScale" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Tipo de Escala Likert</label>
-                        <select id="likertScale" class="w-full bg-gray-50 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg p-2.5 form-select focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                        <label for="likertScale" class="block text-sm font-medium text-gray-300 mb-1">Tipo de Escala Likert</label>
+                        <select id="likertScale" class="w-full bg-gray-700 border border-gray-600 rounded-lg p-2.5 form-select focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 outline-none transition">
                             <option value="1-3">1 al 3</option>
                             <option value="1-4">1 al 4</option>
                             <option value="1-5" selected>1 al 5</option>
@@ -75,16 +75,16 @@
                     </div>
 
                     <div>
-                        <label for="levelType" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Tipo de Niveles</label>
-                        <select id="levelType" class="w-full bg-gray-50 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg p-2.5 form-select focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                        <label for="levelType" class="block text-sm font-medium text-gray-300 mb-1">Tipo de Niveles</label>
+                        <select id="levelType" class="w-full bg-gray-700 border border-gray-600 rounded-lg p-2.5 form-select focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 outline-none transition">
                             <option value="2">2 Niveles (Bajo, Alto)</option>
                             <option value="3" selected>3 Niveles (Bajo, Medio, Alto)</option>
                             <option value="4">4 Niveles (Mínimo, Leve, Moderado, Grave)</option>
                             <option value="5">5 Niveles (Muy Bajo, Bajo, Medio, Alto, Muy Alto)</option>
                         </select>
                     </div>
-                    
-                    <button id="generateBtn" class="w-full bg-indigo-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-300 dark:focus:ring-indigo-800 transition-transform transform hover:scale-105 flex items-center justify-center space-x-2">
+
+                    <button id="generateBtn" class="w-full bg-cyan-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-cyan-700 focus:outline-none focus:ring-4 focus:ring-cyan-300 transition-transform transform hover:scale-105 flex items-center justify-center space-x-2">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
                         <span>Generar Baremo</span>
                     </button>
@@ -96,30 +96,30 @@
                 <!-- Resultado Actual -->
                 <div>
                     <h2 class="text-2xl font-semibold mb-4">Resultado Actual</h2>
-                    <div id="result-wrapper" class="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg min-h-[200px] flex items-center justify-center">
+                    <div id="result-wrapper" class="bg-gray-800 p-6 rounded-2xl shadow-lg min-h-[200px] flex items-center justify-center">
                         <div id="result-container" class="w-full">
-                           <p class="text-gray-500 dark:text-gray-400 text-center">Aquí se mostrará el baremo generado...</p>
+                           <p class="text-gray-400 text-center">Aquí se mostrará el baremo generado...</p>
                         </div>
                     </div>
                     <div id="action-buttons" class="mt-4 flex items-center justify-end space-x-3 hidden">
-                        <button id="saveBtn" class="bg-green-600 text-white font-semibold py-2 px-5 rounded-lg hover:bg-green-700 focus:outline-none focus:ring-4 focus:ring-green-300 dark:focus:ring-green-800 transition flex items-center space-x-2">
+                        <button id="saveBtn" class="bg-green-500 text-white font-semibold py-2 px-5 rounded-lg hover:bg-green-600 focus:outline-none focus:ring-4 focus:ring-green-400 transition flex items-center space-x-2">
                             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
                             <span>Guardar</span>
                         </button>
                         <!-- Dropdown de descarga -->
                         <div class="relative inline-block text-left">
                             <div>
-                                <button type="button" id="downloadMenuBtn" class="inline-flex justify-center w-full rounded-lg border border-gray-300 dark:border-gray-600 shadow-sm px-4 py-2 bg-blue-600 text-white font-semibold hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-100 focus:ring-blue-500 dark:focus:ring-offset-gray-800">
+                                <button type="button" id="downloadMenuBtn" class="inline-flex justify-center w-full rounded-lg border border-gray-600 shadow-sm px-4 py-2 bg-blue-500 text-white font-semibold hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-blue-400">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
                                     Descargar
                                     <svg class="-mr-1 ml-2 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" /></svg>
                                 </button>
                             </div>
-                            <div id="downloadMenu" class="origin-top-right absolute right-0 mt-2 w-56 rounded-md shadow-lg bg-white dark:bg-gray-700 ring-1 ring-black dark:ring-gray-600 ring-opacity-5 focus:outline-none hidden z-10">
+                            <div id="downloadMenu" class="origin-top-right absolute right-0 mt-2 w-56 rounded-md shadow-lg bg-gray-700 ring-1 ring-black ring-opacity-5 focus:outline-none hidden z-10">
                                 <div class="py-1">
-                                    <a href="#" id="downloadPngBtn" class="text-gray-700 dark:text-gray-200 block px-4 py-2 text-sm hover:bg-gray-100 dark:hover:bg-gray-600">Descargar como PNG</a>
-                                    <a href="#" id="downloadPdfBtn" class="text-gray-700 dark:text-gray-200 block px-4 py-2 text-sm hover:bg-gray-100 dark:hover:bg-gray-600">Descargar como PDF</a>
-                                    <a href="#" id="downloadTxtBtn" class="text-gray-700 dark:text-gray-200 block px-4 py-2 text-sm hover:bg-gray-100 dark:hover:bg-gray-600">Descargar como Texto (.txt)</a>
+                                    <a href="#" id="downloadPngBtn" class="text-gray-200 block px-4 py-2 text-sm hover:bg-gray-600">Descargar como PNG</a>
+                                    <a href="#" id="downloadPdfBtn" class="text-gray-200 block px-4 py-2 text-sm hover:bg-gray-600">Descargar como PDF</a>
+                                    <a href="#" id="downloadTxtBtn" class="text-gray-200 block px-4 py-2 text-sm hover:bg-gray-600">Descargar como Texto (.txt)</a>
                                 </div>
                             </div>
                         </div>
@@ -130,10 +130,10 @@
                 <div>
                     <div class="flex justify-between items-center mb-4">
                         <h2 class="text-2xl font-semibold">Baremos Guardados</h2>
-                        <button id="clearAllBtn" class="text-sm text-red-500 hover:text-red-700 dark:hover:text-red-400 transition font-medium">Limpiar todo</button>
+                        <button id="clearAllBtn" class="text-sm text-red-400 hover:text-red-500 transition font-medium">Limpiar todo</button>
                     </div>
                     <div id="saved-list" class="space-y-6">
-                        <p id="saved-placeholder" class="text-gray-500 dark:text-gray-400">Aún no has guardado ningún baremo.</p>
+                        <p id="saved-placeholder" class="text-gray-400">Aún no has guardado ningún baremo.</p>
                     </div>
                 </div>
             </div>
@@ -168,7 +168,7 @@
         generateBtn.addEventListener('click', generateBaremo);
         saveBtn.addEventListener('click', saveBaremo);
         clearAllBtn.addEventListener('click', clearAllBaremos);
-        
+
         // Download Listeners
         downloadMenuBtn.addEventListener('click', () => downloadMenu.classList.toggle('hidden'));
         downloadPngBtn.addEventListener('click', downloadPNG);
@@ -231,11 +231,11 @@
         function renderResult(variableName, baremos, minScore, maxScore, numItems) {
             let tableHTML = `
                 <div class="fade-in">
-                    <h3 class="text-xl font-bold text-center mb-2 text-indigo-600 dark:text-indigo-400">${variableName}</h3>
-                    <p class="text-xs text-gray-500 dark:text-gray-400 text-center mb-4">(Puntaje Mín: ${minScore}, Puntaje Máx: ${maxScore}, Ítems: ${numItems})</p>
+                    <h3 class="text-xl font-bold text-center mb-2 text-cyan-400">${variableName}</h3>
+                    <p class="text-xs text-gray-400 text-center mb-4">(Puntaje Mín: ${minScore}, Puntaje Máx: ${maxScore}, Ítems: ${numItems})</p>
                     <div class="overflow-x-auto">
-                        <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
-                            <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+                        <table class="w-full text-sm text-left text-gray-400">
+                            <thead class="text-xs text-gray-400 uppercase bg-gray-700">
                                 <tr>
                                     <th scope="col" class="px-6 py-3 rounded-l-lg">Nivel</th>
                                     <th scope="col" class="px-6 py-3 rounded-r-lg">Mínimo - Máximo</th>
@@ -245,8 +245,8 @@
             `;
             baremos.forEach((item, index) => {
                 tableHTML += `
-                    <tr class="bg-white dark:bg-gray-800 ${index === baremos.length - 1 ? '' : 'border-b dark:border-gray-700'}">
-                        <td class="px-6 py-4 font-medium text-gray-900 dark:text-white whitespace-nowrap">${item.level}</td>
+                    <tr class="bg-gray-800 ${index === baremos.length - 1 ? '' : 'border-b border-gray-700'}">
+                        <td class="px-6 py-4 font-medium text-white whitespace-nowrap">${item.level}</td>
                         <td class="px-6 py-4">${item.range}</td>
                     </tr>
                 `;
@@ -263,23 +263,23 @@
             }
 
             const savedItem = document.createElement('div');
-            savedItem.className = 'result-card bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg relative fade-in';
+            savedItem.className = 'result-card bg-gray-800 p-6 rounded-2xl shadow-lg relative fade-in';
             savedItem.innerHTML = resultContainer.innerHTML;
-            
+
             const removeBtn = document.createElement('button');
             removeBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-400 hover:text-red-500"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
             removeBtn.className = 'absolute top-4 right-4';
             removeBtn.onclick = () => {
                 savedItem.remove();
                 if (savedList.children.length === 0) {
-                    savedList.innerHTML = '<p id="saved-placeholder" class="text-gray-500 dark:text-gray-400">Aún no has guardado ningún baremo.</p>';
+                    savedList.innerHTML = '<p id="saved-placeholder" class="text-gray-400">Aún no has guardado ningún baremo.</p>';
                 }
             };
-            
+
             savedItem.appendChild(removeBtn);
             savedList.prepend(savedItem);
 
-            resultContainer.innerHTML = '<p class="text-gray-500 dark:text-gray-400 text-center">Baremo guardado. Configura y genera uno nuevo.</p>';
+            resultContainer.innerHTML = '<p class="text-gray-400 text-center">Baremo guardado. Configura y genera uno nuevo.</p>';
             actionButtons.classList.add('hidden');
             currentBaremoData = null;
         }
@@ -290,7 +290,7 @@
             const nodeToCapture = resultContainer.querySelector('div');
             if(nodeToCapture) {
                 html2canvas(nodeToCapture, {
-                    backgroundColor: window.matchMedia('(prefers-color-scheme: dark)').matches ? '#1f2937' : '#ffffff',
+                    backgroundColor: '#1f2937',
                     scale: 2
                 }).then(canvas => {
                     const link = document.createElement('a');
@@ -323,7 +323,7 @@
                 body: tableRows,
                 startY: 35,
             });
-            
+
             doc.save(`${variableName.replace(/\s+/g, '_')}.pdf`);
         }
 
@@ -332,7 +332,7 @@
             if (!currentBaremoData) return;
 
             const { variableName, baremos, minScore, maxScore, numItems } = currentBaremoData;
-            
+
             let textContent = `BAREMO PARA: ${variableName}\n`;
             textContent += `========================================\n`;
             textContent += `Configuración:\n`;
@@ -340,7 +340,7 @@
             textContent += `- Puntaje Máximo: ${maxScore}\n`;
             textContent += `- Número de Ítems: ${numItems}\n`;
             textContent += `========================================\n\n`;
-            
+
             textContent += "Nivel\t\t\tMínimo - Máximo\n";
             textContent += "----------------------------------------\n";
             baremos.forEach(item => {
@@ -356,10 +356,8 @@
         }
 
         function clearAllBaremos() {
-            savedList.innerHTML = '<p id="saved-placeholder" class="text-gray-500 dark:text-gray-400">Aún no has guardado ningún baremo.</p>';
+            savedList.innerHTML = '<p id="saved-placeholder" class="text-gray-400">Aún no has guardado ningún baremo.</p>';
         }
     </script>
 </body>
 </html>
-
-
